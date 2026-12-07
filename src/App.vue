@@ -24824,7 +24824,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: +98 939 390 6096</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: +98 916 642 7426</span>
                               </div>
 
 
@@ -24941,7 +24941,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۳۹۳۹۰۶۰۹۶</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۱۶۶۴۲۷۴۲۶</span>
                               </div>
 
 
@@ -25062,7 +25062,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: +98 939 390 6096</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: </span>
                               </div>
 
 
@@ -25179,7 +25179,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۳۹۳۹۰۶۰۹۶</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۱۶۶۴۲۷۴۲۶</span>
                               </div>
 
 
@@ -25301,7 +25301,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: +98 939 390 6096</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">Phone Number: +98 916 642 7426</span>
                               </div>
 
 
@@ -25418,7 +25418,7 @@ Bachelor's Degree
                                     <use href="#phone"></use>
                                   </svg>
                                 </div>
-                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۳۹۳۹۰۶۰۹۶</span>
+                                <span class="font-IrBold text-sm text-gray-800 mt-0.5 text-shadow-sm">شماره تماس : ۰۹۱۶۶۴۲۷۴۲۶</span>
                               </div>
 
 
@@ -25533,7 +25533,7 @@ Bachelor's Degree
                                   <use href="#phone"></use>
                                 </svg>
                               </div>
-                              <span class="font-IrBold text-sm text-gray-800 text-shadow-sm">+98 939 390 6096</span>
+                              <span class="font-IrBold text-sm text-gray-800 text-shadow-sm">+98 916 642 7426</span>
                             </div>
 
                             <div class="flex items-center gap-2">
@@ -25632,7 +25632,7 @@ Bachelor's Degree
                                   <use href="#phone"></use>
                                 </svg>
                               </div>
-                              <span class="font-IrBold text-sm text-gray-800 text-shadow-sm">۰۹۳۹۳۹۰۶۰۹۶</span>
+                              <span class="font-IrBold text-sm text-gray-800 text-shadow-sm">۰۹۱۶۶۴۲۷۴۲۶</span>
                             </div>
 
                             <div class="flex items-center gap-x-2 justify-start">
