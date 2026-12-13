@@ -233,7 +233,7 @@ const profile = {
     "phoneDisplay": "+98 916 642 7426",
     "experience": [
       {
-        "title": "Business Executive",
+        "title": "CEO",
         "company": "Radin Fanavaran Farano Co.",
         "date": "22 Nov 2026 – Present",
         "location": "Khuzestan, Iran",
@@ -452,7 +452,7 @@ const profile = {
     "phoneDisplay": "۰۹۱۶۶۴۲۷۴۲۶",
     "experience": [
       {
-        "title": "مدیر ارشد کسب‌وکار",
+        "title": "مدیر عامل",
         "company": "شرکت رادین فناوران فرانو",
         "date": "۱ آذر ۱۴۰۵ – تاکنون",
         "location": "خوزستان، ایران",
