@@ -86,7 +86,21 @@
           <div class="timeline">
             <article v-for="(job, index) in content.experience" :key="index" class="career-entry" :class="{ current: index === 0 }">
               <span class="timeline-dot" aria-hidden="true"></span>
-              <div class="career-card">
+              <div v-if="job.pending" class="career-card career-pending">
+                <div class="pending-skeleton" aria-hidden="true">
+                  <div class="pending-head">
+                    <span class="pending-logo"></span>
+                    <span class="pending-lines"><i></i><i></i></span>
+                    <span class="pending-lines pending-meta"><i></i><i></i></span>
+                  </div>
+                  <div class="pending-body"><i></i><i></i><i></i></div>
+                </div>
+                <div class="pending-overlay">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  <span>{{ isFa ? 'در حال به‌روزرسانی' : 'Currently being updated' }}</span>
+                </div>
+              </div>
+              <div v-else class="career-card">
                 <div class="career-head">
                   <div class="entry-logo">
                     <img v-if="job.logo" :src="images[job.logo]" :alt="job.company" width="52" height="52" loading="lazy" decoding="async" />
@@ -159,7 +173,6 @@ import asset6 from "@/assets/image/factory/tap.png"
 import asset7 from "@/assets/image/factory/harrir.png"
 import asset8 from "@/assets/image/factory/sanat.png"
 import asset9 from "@/assets/image/factory/rata.jpg"
-import radin from "@/assets/image/factory/radin.png"
 import asset10 from "@/assets/image/edu/azad.png"
 import asset11 from "@/assets/image/edu/e2.jpg"
 import asset12 from "@/assets/image/edu/teh.png"
@@ -179,7 +192,7 @@ import asset25 from "@/assets/image/edu/e3.jpg"
 import asset26 from "@/assets/image/ce/c2.jpg"
 import asset27 from "@/assets/image/call/ca1.jpg"
 
-const images = { radin, asset2, asset3, asset4, asset5, asset6, asset7, asset8, asset9, asset10, asset11, asset12, asset13, asset14, asset15, asset16, asset17, asset18, asset19, asset20, asset21, asset22, asset23, asset24, asset25, asset26, asset27 }
+const images = { asset2, asset3, asset4, asset5, asset6, asset7, asset8, asset9, asset10, asset11, asset12, asset13, asset14, asset15, asset16, asset17, asset18, asset19, asset20, asset21, asset22, asset23, asset24, asset25, asset26, asset27 }
 const sectionImages = {"about": "asset23", "experience": "asset24", "education": "asset25", "certification": "asset26", "contact": "asset27"}
 const companyLogos = [
   {
@@ -232,17 +245,7 @@ const profile = {
     "linkedinLabel": "LinkedIn",
     "phoneDisplay": "+98 916 642 7426",
     "experience": [
-      {
-        "title": "CEO",
-        "company": "Radin Fanavaran Farano Co.",
-        "date": "22 Nov 2026 – Present",
-        "location": "Khuzestan, Iran",
-        "label": "Responsibilities & achievements",
-        "achievements": [
-          "Responsible for strategic leadership, corporate management, and operational direction, including the development and management of Industry Express Group, an integrated digital ecosystem focused on industrial services, business connectivity, and technology-driven solutions."
-        ],
-        "logo": "radin"
-      },
+      { "pending": true },
       {
         "title": "Senior Quality Manager | Rata",
         "company": "Rata Company",
@@ -451,17 +454,7 @@ const profile = {
     "linkedinLabel": "لینکدین",
     "phoneDisplay": "۰۹۱۶۶۴۲۷۴۲۶",
     "experience": [
-      {
-        "title": "مدیر عامل",
-        "company": "شرکت رادین فناوران فرانو",
-        "date": "۱ آذر ۱۴۰۵ – تاکنون",
-        "location": "خوزستان، ایران",
-        "label": "جزئیات و دستاوردها",
-        "achievements": [
-          "مسئول رهبری استراتژیک، مدیریت شرکت و هدایت عملیات اجرایی، از جمله توسعه و مدیریت گروه صنعت اکسپرس، اکوسیستم یکپارچه دیجیتال با تمرکز بر خدمات صنعتی، ارتباطات کسب‌وکار و راهکارهای فناورانه."
-        ],
-        "logo": "radin"
-      },
+      { "pending": true },
       {
         "title": "مدیر ارشد کیفیت | راتا",
         "company": "شرکت راتا",
@@ -972,4 +965,22 @@ watch(locale, () => { if (typeof document !== 'undefined') updateDocument() })
   .company-group + .company-group { display: none; }
 }
 
+
+/* Unreleased position: decorative placeholders only; no private data. */
+.career-pending { position:relative; overflow:hidden; min-height:156px; display:grid; align-items:center; }
+.pending-skeleton { filter:blur(5px); opacity:.48; pointer-events:none; user-select:none; }
+.pending-head { display:grid; grid-template-columns:52px minmax(0,1fr) minmax(0,.55fr); gap:13px; align-items:center; }
+.pending-logo { width:52px; height:52px; border-radius:10px; background:#bdcfe1; }
+.pending-lines { display:grid; gap:9px; }
+.pending-lines i,.pending-body i { display:block; height:9px; border-radius:4px; background:#9db2cb; width:78%; }
+.pending-lines i:last-child { width:54%; background:#becddd; }
+.pending-body { display:grid; gap:8px; margin-block-start:18px; padding-inline-start:65px; }
+.pending-body i { width:95%; background:#b8c9dc; height:7px; }
+.pending-body i:nth-child(2) { width:86%; }
+.pending-body i:last-child { width:60%; }
+.pending-overlay { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; gap:8px; background:rgb(248 251 255 / 55%); color:var(--blue-deep); font-size:14px; font-weight:700; text-align:center; padding:16px; }
+@media (max-width:950px) { .pending-head { grid-template-columns:46px minmax(0,1fr); }.pending-meta { grid-column:2; }.pending-body { padding-inline-start:0; } }
+@media (max-width:650px) { .career-pending { min-height:156px; }.pending-head { grid-template-columns:42px minmax(0,1fr); gap:9px; }.pending-logo { width:42px; height:42px; }.pending-overlay { font-size:13px; } }
+
 </style>
+
