@@ -56,11 +56,7 @@
         <div class="shell company-row">
           <div class="company-heading">
             <p class="company-label"><span class="company-dash" aria-hidden="true"></span>{{ content.companies }}</p>
-            <div class="company-controls" dir="ltr">
-              <button type="button" class="company-control" :aria-label="isFa ? 'لوگوهای قبلی' : 'Previous logos'" @click="stepLogos(-1)">‹</button>
-              <button type="button" class="company-control pause-control" :aria-label="logosPaused ? (isFa ? 'ادامه حرکت لوگوها' : 'Play logo animation') : (isFa ? 'توقف حرکت لوگوها' : 'Pause logo animation')" :aria-pressed="logosPaused" @click="logosPaused = !logosPaused"><span aria-hidden="true">{{ logosPaused ? '▶' : 'Ⅱ' }}</span></button>
-              <button type="button" class="company-control" :aria-label="isFa ? 'لوگوهای بعدی' : 'Next logos'" @click="stepLogos(1)">›</button>
-            </div>
+
           </div>
           <div ref="logoViewport" class="company-logos" :class="{ 'is-paused': logosPaused }" dir="ltr">
             <div ref="logoTrack" class="company-track">
@@ -464,7 +460,7 @@ const profile = {
         "achievements": [
           "مسئول رهبری استراتژیک، مدیریت شرکت و هدایت عملیات اجرایی، از جمله توسعه و مدیریت گروه صنعت اکسپرس، اکوسیستم یکپارچه دیجیتال با تمرکز بر خدمات صنعتی، ارتباطات کسب‌وکار و راهکارهای فناورانه."
         ],
-        "logo": null
+        "logo": "radin"
       },
       {
         "title": "مدیر ارشد کیفیت | راتا",
