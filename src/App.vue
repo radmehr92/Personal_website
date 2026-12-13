@@ -216,7 +216,7 @@ const companyLogos = [
 const profile = {
   "en": {
     "name": "Ali Radmehr",
-    "role": "Industrial Executive",
+    "role": "Business Executive",
     "specialty": "Strategy · Operations · Technology",
     "bio": "Master's degree holder in Industrial Engineering (Quality and Productivity) with an MBA from the University of Tehran and a background in Chemical Engineering, specializing in Quality Management across industrial and manufacturing environments. Experienced in leading Quality Control and Quality Assurance teams, managing quality operations, implementing quality standards and systems, and driving continuous improvement through CAPA, SPC, FMEA, and root cause analysis. Skilled in integrating QC and QA into production processes, while leveraging technical and R&D expertise to enhance process reliability, product quality, and operational performance.",
     "linkedin": "My LinkedIn",
@@ -233,7 +233,7 @@ const profile = {
     "phoneDisplay": "+98 916 642 7426",
     "experience": [
       {
-        "title": "CEO & COO",
+        "title": "Business Executive",
         "company": "Radin Fanavaran Farano Co.",
         "date": "22 Nov 2026 – Present",
         "location": "Khuzestan, Iran",
@@ -435,7 +435,7 @@ const profile = {
   },
   "fa": {
     "name": "علی رادمهر",
-    "role": "مدیر ارشد صنعتی",
+    "role": "مدیر ارشد کسب‌وکار",
     "specialty": "استراتژی · عملیات · فناوری",
     "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی.",
     "linkedin": "لینکدین من",
@@ -452,7 +452,7 @@ const profile = {
     "phoneDisplay": "۰۹۱۶۶۴۲۷۴۲۶",
     "experience": [
       {
-        "title": "مدیرعامل و مدیر ارشد عملیات",
+        "title": "مدیر ارشد کسب‌وکار",
         "company": "شرکت رادین فناوران فرانو",
         "date": "۱ آذر ۱۴۰۵ – تاکنون",
         "location": "خوزستان، ایران",
@@ -701,7 +701,7 @@ function closeOnEscape(e) {
 }
 function updateDocument() {
   document.documentElement.lang = isFa.value ? 'fa' : 'en'
-  document.title = isFa.value ? 'علی رادمهر | مدیر ارشد صنعتی' : 'Ali Radmehr | Industrial Executive'
+  document.title = isFa.value ? 'علی رادمهر | مدیر ارشد کسب‌وکار' : 'Ali Radmehr | Business Executive'
 }
 // Preserve analytics integrations present in the supplied project.
 function initializeAnalytics() {
