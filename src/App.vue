@@ -352,7 +352,7 @@ const profile = {
       },
       {
         "title": "MBA",
-        "date": "2025 – Present",
+        "date": "2024 – 2026",
         "institution": "University of Tehran",
         "location": "Tehran, Tehran Province, Iran",
         "degree": "Business Administration and Management – General",
