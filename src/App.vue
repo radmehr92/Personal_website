@@ -438,7 +438,7 @@ const profile = {
   },
   "fa": {
     "name": "علی رادمهر",
-    "role": "مدیر ارشد کسب‌وکار",
+    "role": "مدیر ارشد اجرایی",
     "specialty": "استراتژی · عملیات · فناوری",
     "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی.",
     "linkedin": "لینکدین من",
@@ -694,7 +694,7 @@ function closeOnEscape(e) {
 }
 function updateDocument() {
   document.documentElement.lang = isFa.value ? 'fa' : 'en'
-  document.title = isFa.value ? 'علی رادمهر | مدیر ارشد کسب‌وکار' : 'Ali Radmehr | Business Executive'
+  document.title = isFa.value ? 'علی رادمهر | مدیر ارشد اجرایی' : 'Ali Radmehr | Business Executive'
 }
 // Preserve analytics integrations present in the supplied project.
 function initializeAnalytics() {
@@ -983,4 +983,3 @@ watch(locale, () => { if (typeof document !== 'undefined') updateDocument() })
 @media (max-width:650px) { .career-pending { min-height:156px; }.pending-head { grid-template-columns:42px minmax(0,1fr); gap:9px; }.pending-logo { width:42px; height:42px; }.pending-overlay { font-size:13px; } }
 
 </style>
-
