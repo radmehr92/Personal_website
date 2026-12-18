@@ -265,7 +265,7 @@ const profile = {
         "logo": "asset9"
       },
       {
-        "title": "Project Quality Manager | Sanat Express",
+        "title": "Project & Quality Management | Sanat Express",
         "company": "Borna Varna Sanat Technology Development Company",
         "date": "Jul 2024 - Sep 2025 · 1 yr 1 mo",
         "location": "Tehran, Iran",
@@ -325,7 +325,7 @@ const profile = {
         "logo": "asset7"
       },
       {
-        "title": "Project Quality Manager | Hamyar Naft",
+        "title": "Project & Quality Management | Hamyar Naft",
         "company": "Ministry of Petroleum",
         "date": "Aug 2018 - Jul 2020 · 1 yr 11 mos",
         "location": "Tehran, Iran",
@@ -474,7 +474,7 @@ const profile = {
         "logo": "asset9"
       },
       {
-        "title": "مدیر کیفیت پروژه | صنعت اکسپرس",
+        "title": "مدیریت پروژه و کیفیت | صنعت اکسپرس",
         "company": "شرکت توسعه صنعت ورنا فناوری برنا",
         "date": "مرداد ۱۴۰۳ - شهریور ۱۴۰۴ · ۱ سال و ۱ ماه",
         "location": "تهران، ایران",
@@ -534,7 +534,7 @@ const profile = {
         "logo": "asset7"
       },
       {
-        "title": "مدیر کیفیت پروژه | همیار نفت",
+        "title": "مدیریت پروژه و کیفیت | همیار نفت",
         "company": "وزارت نفت - شرکت نفت",
         "date": "مرداد ۱۳۹۷ – تیر ۱۳۹۹ / ۱ سال و ۱۱ ماه",
         "location": "تهران، استان تهران، ایران",
@@ -983,3 +983,4 @@ watch(locale, () => { if (typeof document !== 'undefined') updateDocument() })
 @media (max-width:650px) { .career-pending { min-height:156px; }.pending-head { grid-template-columns:42px minmax(0,1fr); gap:9px; }.pending-logo { width:42px; height:42px; }.pending-overlay { font-size:13px; } }
 
 </style>
+
