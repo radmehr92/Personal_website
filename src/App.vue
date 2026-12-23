@@ -231,7 +231,7 @@ import asset19 from "@/assets/image/ce/re.png"
 import asset20 from "@/assets/image/industry/bg2.jpg"
 import asset21 from "@/assets/image/ce/as.png"
 import asset22 from "@/assets/image/ce/de.jpg"
-import asset23 from "@/assets/image/industry/4.jpg"
+import asset23 from "@/assets/image/industry/industrial-quality-ai.png"
 import asset24 from "@/assets/image/industry/2.jpg"
 import asset25 from "@/assets/image/edu/e3.jpg"
 import asset26 from "@/assets/image/ce/c2.jpg"
@@ -276,7 +276,7 @@ const profile = {
     "name": "Ali Radmehr",
     "role": "Business Executive",
     "specialty": "Strategy · Operations · Technology",
-    "bio": "Master's degree holder in Industrial Engineering (Quality and Productivity) with an MBA from the University of Tehran and a background in Chemical Engineering, specializing in Quality Management across industrial and manufacturing environments. Experienced in leading Quality Control and Quality Assurance teams, managing quality operations, implementing quality standards and systems, and driving continuous improvement through CAPA, SPC, FMEA, and root cause analysis. Skilled in integrating QC and QA into production processes, while leveraging technical and R&D expertise to enhance process reliability, product quality, and operational performance. I also work as a full-stack developer and develop AI systems for industrial applications, combining software engineering with industrial management and process improvement.",
+    "bio": "Master's degree holder in Industrial Engineering (Quality and Productivity) with an MBA from the University of Tehran and a background in Chemical Engineering, specializing in Quality Management across industrial and manufacturing environments. Experienced in leading Quality Control and Quality Assurance teams, managing quality operations, implementing quality standards and systems, and driving continuous improvement through CAPA, SPC, FMEA, and root cause analysis. Skilled in integrating QC and QA into production processes, while leveraging technical and R&D expertise to enhance process reliability, product quality, and operational performance. I also work as a full-stack developer and develop AI systems for industrial applications, combining software engineering with industrial management and process improvement. I have designed a dedicated Statistical Process Control (SPC) monitoring system and a pilot AI system for industrial quality control.",
     "linkedin": "My LinkedIn",
     "contactCta": "Contact Me",
     "companies": "Companies I've Worked With",
@@ -510,7 +510,7 @@ const profile = {
     "name": "علی رادمهر",
     "role": "مدیر ارشد اجرایی",
     "specialty": "استراتژی · عملیات · فناوری",
-    "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی. در کنار فعالیت‌های مدیریتی، به‌عنوان توسعه‌دهنده فول‌استک و توسعه‌دهنده سیستم‌های هوش مصنوعی در صنعت فعالیت می‌کنم و مهندسی نرم‌افزار را با مدیریت صنعتی و بهبود فرآیندها پیوند می‌دهم.",
+    "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی. در کنار فعالیت‌های مدیریتی، به‌عنوان توسعه‌دهنده فول‌استک و توسعه‌دهنده سیستم‌های هوش مصنوعی در صنعت فعالیت می‌کنم و مهندسی نرم‌افزار را با مدیریت صنعتی و بهبود فرآیندها پیوند می‌دهم. از جمله دستاوردهای فنی من، طراحی سیستم تخصصی مانیتورینگ کنترل آماری فرآیند (SPC) و طراحی سیستم پایلوت هوش مصنوعی در کنترل کیفیت صنعتی است.",
     "linkedin": "لینکدین من",
     "contactCta": "تماس با من",
     "companies": "شرکت‌هایی که با آن‌ها همکاری داشته‌ام",
