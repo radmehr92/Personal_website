@@ -76,6 +76,51 @@
         </div>
       </section>
 
+      <section id="technology" class="section-anchor technology-section" aria-labelledby="technology-title">
+        <div class="shell technology-grid">
+          <div class="technology-heading">
+            <h2 id="technology-title"><span class="heading-dash" aria-hidden="true"></span>{{ content.technologyTitle }}</h2>
+          </div>
+          <div class="technology-content">
+            <div class="technology-cards">
+              <article v-for="item in content.technologyAreas" :key="item.id" class="technology-card">
+                <div class="technology-icon" aria-hidden="true">
+                  <svg v-if="item.id === 'fullstack'" viewBox="0 0 56 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="16" y="12" width="32" height="27" rx="4" fill="#e1edfc" stroke="#9bbbe2"/>
+                    <rect x="5" y="5" width="36" height="28" rx="4" fill="#fff" stroke="#5279a5"/>
+                    <path d="M5 12h36" stroke="#bacce0"/><circle cx="10" cy="8.5" r="1.2" fill="#eab308"/><circle cx="14" cy="8.5" r="1" fill="#90acce"/>
+                    <path d="m18 18-5 5 5 5m10-10 5 5-5 5m-3-11-3 12" stroke="#075aaf"/>
+                    <path d="M22 39v-3m12 3v-3m-16 7h20" stroke="#9bbbe2"/>
+                  </svg>
+                  <svg v-else-if="item.id === 'ai'" viewBox="0 0 56 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 10h10l6 10m-16 17h10l6-9m22-18H37l-6 10m16 17H37l-6-9M28 5v10m0 18v10" stroke="#9bbbe2"/>
+                    <rect x="17" y="13" width="22" height="22" rx="5" fill="#e1edfc" stroke="#5279a5"/>
+                    <path d="m23 24 4 4 7-8" stroke="#075aaf" stroke-width="2"/>
+                    <circle cx="8" cy="10" r="3" fill="#fff" stroke="#5279a5"/><circle cx="8" cy="37" r="3" fill="#fff" stroke="#5279a5"/><circle cx="48" cy="10" r="3" fill="#fff" stroke="#5279a5"/><circle cx="48" cy="37" r="3" fill="#fff" stroke="#5279a5"/><circle cx="28" cy="5" r="2" fill="#eab308"/><circle cx="28" cy="43" r="2" fill="#eab308"/>
+                  </svg>
+                  <svg v-else-if="item.id === 'architecture'" viewBox="0 0 56 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M28 4 42 11.5 28 19 14 11.5 28 4Z" fill="#fff" stroke="#5279a5"/><path d="M14 11.5v13L28 32l14-7.5v-13M28 19v13" fill="#e1edfc" stroke="#5279a5"/>
+                    <path d="m5 28 11-6 12 6-12 6-11-6Zm23 0 12-6 11 6-11 6-12-6Z" fill="#fff" stroke="#5279a5"/>
+                    <path d="M5 28v8l11 6 12-6v-8m-12 6v8m12-6 12 6 11-6v-8m-11 6v8" fill="#edf4fc" stroke="#5279a5"/>
+                    <path d="m28 7 8 4.5-8 4.5-8-4.5 8-4.5Z" fill="#eab308" stroke="none"/>
+                  </svg>
+                  <svg v-else viewBox="0 0 56 48" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5" y="7" width="45" height="34" rx="5" fill="#fff" stroke="#9bbbe2"/>
+                    <path d="M12 32V16m0 16h31" stroke="#c3d5eb"/>
+                    <rect x="15" y="25" width="5" height="7" rx="1" fill="#d2e3f8"/><rect x="24" y="21" width="5" height="11" rx="1" fill="#abc7ed"/><rect x="33" y="15" width="5" height="17" rx="1" fill="#7fa7dc"/>
+                    <path d="m16 20 9-5 8 3 12-10" stroke="#075aaf" stroke-width="1.8"/><path d="M40 8h5v5" stroke="#075aaf"/><circle cx="44.5" cy="8" r="2.4" fill="#eab308" stroke="#fff"/>
+                  </svg>
+                </div>
+                <div class="technology-card-copy">
+                  <h3>{{ item.title }}</h3>
+                  <p>{{ item.description }}</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section id="experience" class="section-anchor experience-section" aria-labelledby="experience-title">
         <div class="shell experience-grid">
           <aside class="section-heading experience-aside">
@@ -231,7 +276,7 @@ const profile = {
     "name": "Ali Radmehr",
     "role": "Business Executive",
     "specialty": "Strategy · Operations · Technology",
-    "bio": "Master's degree holder in Industrial Engineering (Quality and Productivity) with an MBA from the University of Tehran and a background in Chemical Engineering, specializing in Quality Management across industrial and manufacturing environments. Experienced in leading Quality Control and Quality Assurance teams, managing quality operations, implementing quality standards and systems, and driving continuous improvement through CAPA, SPC, FMEA, and root cause analysis. Skilled in integrating QC and QA into production processes, while leveraging technical and R&D expertise to enhance process reliability, product quality, and operational performance.",
+    "bio": "Master's degree holder in Industrial Engineering (Quality and Productivity) with an MBA from the University of Tehran and a background in Chemical Engineering, specializing in Quality Management across industrial and manufacturing environments. Experienced in leading Quality Control and Quality Assurance teams, managing quality operations, implementing quality standards and systems, and driving continuous improvement through CAPA, SPC, FMEA, and root cause analysis. Skilled in integrating QC and QA into production processes, while leveraging technical and R&D expertise to enhance process reliability, product quality, and operational performance. I also work as a full-stack developer and develop AI systems for industrial applications, combining software engineering with industrial management and process improvement.",
     "linkedin": "My LinkedIn",
     "contactCta": "Contact Me",
     "companies": "Companies I've Worked With",
@@ -417,7 +462,7 @@ const profile = {
       }
     ],
     "eyebrow": "PROFESSIONAL PROFILE",
-    "heroBio": "Driving operational excellence, business growth, and continuous improvement in industrial and technology-driven environments.",
+    "heroBio": "Driving operational excellence and business growth through industrial management, full-stack development, and AI systems for industry.",
     "profileLabel": "My Journey",
     "home": "Home",
     "about": "About",
@@ -428,6 +473,31 @@ const profile = {
       "Operations & Performance",
       "Quality Management & Systems",
       "Continuous Improvement & Operational Excellence"
+    ],
+    "technologyNav": "Technology",
+    "technologyTitle": "Technology & Software Development",
+    "technologyIntro": "Connecting industrial expertise with software engineering and intelligent systems to support operational performance and digital transformation.",
+    "technologyAreas": [
+      {
+        "id": "fullstack",
+        "title": "Full-Stack Development",
+        "description": "Building end-to-end web applications."
+      },
+      {
+        "id": "ai",
+        "title": "Industrial AI",
+        "description": "Intelligent systems for industrial processes and decisions."
+      },
+      {
+        "id": "architecture",
+        "title": "Software Architecture",
+        "description": "Designing modular, scalable software systems."
+      },
+      {
+        "id": "digital",
+        "title": "Digital Transformation",
+        "description": "Digitizing workflows to improve operational performance."
+      }
     ],
     "menuLabel": "Navigation menu",
     "languageLabel": "Site language",
@@ -440,7 +510,7 @@ const profile = {
     "name": "علی رادمهر",
     "role": "مدیر ارشد اجرایی",
     "specialty": "استراتژی · عملیات · فناوری",
-    "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی.",
+    "bio": "کارشناسی ارشد مهندسی صنایع گرایش کیفیت و بهره‌وری، فارغ‌التحصیل مهندسی شیمی با مدرک MBA از دانشگاه تهران و تخصص در مدیریت کیفیت در محیط‌های صنعتی و تولیدی. دارای تجربه رهبری تیم‌های کنترل کیفیت و تضمین کیفیت، مدیریت عملیات کیفی، استقرار استانداردها و سیستم‌های کیفیت و پیشبرد بهبود مستمر از طریق ابزارهایی مانند CAPA، SPC، FMEA و تحلیل علت ریشه‌ای. مهارت در یکپارچه‌سازی کنترل کیفیت و تضمین کیفیت در فرآیندهای تولید و بهره‌گیری از دانش فنی و تحقیق و توسعه برای ارتقای قابلیت اطمینان فرآیند، کیفیت محصول و عملکرد عملیاتی. در کنار فعالیت‌های مدیریتی، به‌عنوان توسعه‌دهنده فول‌استک و توسعه‌دهنده سیستم‌های هوش مصنوعی در صنعت فعالیت می‌کنم و مهندسی نرم‌افزار را با مدیریت صنعتی و بهبود فرآیندها پیوند می‌دهم.",
     "linkedin": "لینکدین من",
     "contactCta": "تماس با من",
     "companies": "شرکت‌هایی که با آن‌ها همکاری داشته‌ام",
@@ -626,7 +696,7 @@ const profile = {
       }
     ],
     "eyebrow": "مسیر من",
-    "heroBio": "تمرکز بر تعالی عملیاتی، رشد کسب‌وکار و بهبود مستمر در محیط‌های صنعتی و فناورانه.",
+    "heroBio": "تمرکز بر تعالی عملیاتی و رشد کسب‌وکار، در کنار توسعه نرم‌افزارهای فول‌استک و سیستم‌های هوش مصنوعی در صنعت.",
     "profileLabel": "مسیر من",
     "home": "خانه",
     "about": "درباره من",
@@ -637,6 +707,31 @@ const profile = {
       "عملیات و عملکرد",
       "مدیریت و سیستم‌های کیفیت",
       "بهبود مستمر و تعالی عملیاتی"
+    ],
+    "technologyNav": "فناوری",
+    "technologyTitle": "فناوری و توسعه نرم‌افزار",
+    "technologyIntro": "تلفیق دانش صنعتی با مهندسی نرم‌افزار و سیستم‌های هوشمند برای بهبود عملکرد عملیاتی و تحول دیجیتال.",
+    "technologyAreas": [
+      {
+        "id": "fullstack",
+        "title": "توسعه نرم‌افزار فول‌استک",
+        "description": "توسعه کامل نرم‌افزارهای تحت وب، از رابط کاربری تا بک‌اند."
+      },
+      {
+        "id": "ai",
+        "title": "هوش مصنوعی صنعتی",
+        "description": "توسعه سیستم‌های هوشمند برای فرآیندها و تصمیم‌گیری صنعتی."
+      },
+      {
+        "id": "architecture",
+        "title": "معماری نرم‌افزار",
+        "description": "طراحی سیستم‌های نرم‌افزاری ماژولار و مقیاس‌پذیر."
+      },
+      {
+        "id": "digital",
+        "title": "تحول دیجیتال",
+        "description": "دیجیتالی‌سازی فرآیندها برای بهبود عملکرد عملیاتی."
+      }
     ],
     "menuLabel": "منوی پیمایش",
     "languageLabel": "زبان سایت",
@@ -672,6 +767,7 @@ const activeSection = ref('bio')
 const nav = computed(() => [
   { id: 'bio', label: content.value.home },
   { id: 'about', label: content.value.about },
+  { id: 'technology', label: content.value.technologyNav },
   { id: 'experience', label: content.value.experienceTitle },
   { id: 'education', label: content.value.educationTitle },
   { id: 'certification', label: isFa.value ? 'دوره‌ها' : 'Certifications' },
@@ -982,5 +1078,36 @@ watch(locale, () => { if (typeof document !== 'undefined') updateDocument() })
 @media (max-width:950px) { .pending-head { grid-template-columns:46px minmax(0,1fr); }.pending-meta { grid-column:2; }.pending-body { padding-inline-start:0; } }
 @media (max-width:650px) { .career-pending { min-height:156px; }.pending-head { grid-template-columns:42px minmax(0,1fr); gap:9px; }.pending-logo { width:42px; height:42px; }.pending-overlay { font-size:13px; } }
 
-</style>
 
+/* Compact technology panel: custom technical motifs, one shared surface, no large cards. */
+.technology-section { padding-block:24px; background:#fff; border-bottom:1px solid #e6edf5; }
+.technology-grid { display:grid; gap:15px; }
+.technology-heading h2 { display:flex; align-items:center; gap:0; color:var(--ink); font-size:clamp(17px,1.55vw,21px); font-weight:700; line-height:1.55; }
+.technology-content { min-width:0; }
+.technology-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border:1px solid #dfe8f3; background:#fbfdff; border-radius:12px; }
+.technology-card { display:grid; grid-template-columns:48px minmax(0,1fr); align-content:center; align-items:start; gap:12px; min-width:0; padding:17px 15px; border-inline-end:1px solid #e1e9f2; }
+.technology-card:last-child { border-inline-end:0; }
+.technology-icon { display:grid; place-items:center; width:48px; height:45px; flex:none; margin-top:1px; }
+.technology-icon svg { width:100%; height:100%; overflow:visible; }
+.technology-card-copy { min-width:0; }
+.technology-card h3 { font-size:13px; font-weight:700; line-height:1.55; overflow-wrap:anywhere; color:var(--ink); }
+.technology-card p { margin-top:5px; font-size:12px; line-height:1.65; color:var(--muted); overflow-wrap:anywhere; }
+@media (max-width:1150px) { .technology-card { grid-template-columns:42px minmax(0,1fr); gap:9px; padding:15px 11px; } .technology-icon { width:42px; height:40px; } }
+/* Keep the existing navigation adjustment unchanged. */
+@media (max-width:1050px) and (min-width:951px) { .desktop-nav { gap:10px; } .desktop-nav a { font-size:12px; } }
+@media (max-width:950px) {
+  .technology-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .technology-card:nth-child(even) { border-inline-end:0; }
+  .technology-card:nth-child(-n+2) { border-bottom:1px solid #e1e9f2; }
+}
+@media (max-width:650px) {
+  .technology-section { padding-block:19px; }
+  .technology-grid { gap:12px; }
+  .technology-card { grid-template-columns:1fr; gap:7px; padding:12px; align-content:start; }
+  .technology-icon { width:43px; height:38px; margin:0; }
+  .technology-card h3 { font-size:12px; }
+  .technology-card p { font-size:11.5px; line-height:1.7; }
+}
+@media (max-width:370px) { .technology-card { padding:10px; } }
+
+</style>
